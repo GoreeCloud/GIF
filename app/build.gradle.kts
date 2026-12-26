@@ -35,7 +35,7 @@ kotlin {
 dependencies {
     // Brings Compose and Material 3 with it. After changing the version, update its checksums in gradle/verification-metadata.xml.
     implementation("com.goreecloud.ui:gc-ui-compose:1.3.0")
-    val composeBom = platform("androidx.compose:compose-bom:2026.09.00")
+    val composeBom = platform("androidx.compose:compose-bom:2026.12.00")
     implementation(composeBom)
     implementation("androidx.compose.material:material-icons-extended")
     implementation("androidx.activity:activity-compose:1.13.0")
