@@ -44,7 +44,7 @@ Openverse search needs network access. Sticker *metadata search* is offline; fir
 
 ## Sources, licensing and limits
 
-The first-party app source is **MIT** (see LICENSE). The bundled OpenMoji catalog metadata and remotely fetched OpenMoji art are **CC BY-SA 4.0**, not MIT; see `third_party/openmoji` and [OpenMoji](https://github.com/hfg-gmuend/openmoji). GIFs belong to their respective creators. Openverse returns per-item licenses and attribution; **not every GIF is free of reuse conditions**. Always respect creator attribution, license, share-alike and noncommercial terms, where applicable. The in-app preview shows source/credit.
+The first-party app source is **[MIT](LICENSE)**. The bundled OpenMoji catalog metadata and remotely fetched OpenMoji art are **CC BY-SA 4.0**, not MIT; see `third_party/openmoji` and [OpenMoji](https://github.com/hfg-gmuend/openmoji). GIFs belong to their respective creators. Openverse returns per-item licenses and attribution; **not every GIF is free of reuse conditions**. Always respect creator attribution, license, share-alike and noncommercial terms, where applicable. The in-app preview shows source/credit.
 
 Openverse is a public external service subject to availability and anonymous rate limits. Direct GIF URLs are hosted by third-party sources. GIFs exceeding 25 MiB, non-HTTPS links, local/reserved IP resolutions, download redirects and unexpected formats are rejected. Image previews use a separate HTTPS-only redirect policy with public DNS checks. Content is not uploaded to GoreeCloud.
 
@@ -52,6 +52,6 @@ See [Architecture](docs/ARCHITECTURE.md), [Features](docs/FEATURES.md), [Objecti
 
 ## Ecosystem obligations
 
-The Android UI now includes an attributed, pinned source snapshot of the GC UI Material 3 Expressive adapter (see gc-ui-compose/UPSTREAM.md); this is not a released native GC UI SDK or proof of physical-device visual acceptance. GoreeShield privacy and Wardveil cybersecurity are assessed as separate boundaries. GoreeCloud Identity and Mesh connectivity are not installed; anonymous offline functionality deliberately has no central sign-in dependency. No Anchor/Stable/MIPS acceptance is claimed.
+The Android UI uses the shared [GoreeCloud UI 1.3.0](https://github.com/GoreeCloud/gc-ui/releases/tag/v1.3.0) library (MIT), pinned by checksum; this is not proof of visual acceptance. GoreeShield privacy and Wardveil cybersecurity are assessed as separate boundaries. GoreeCloud Identity and Mesh connectivity are not installed; anonymous offline functionality deliberately has no central sign-in dependency. No Anchor/Stable/MIPS acceptance is claimed.
 
 Copyright 2026 GoreeCloud. Third-party credits and licenses are retained separately.
