@@ -20,3 +20,5 @@ dependencyResolutionManagement {
 }
 rootProject.name = "GoreeCloud-GIF"
 include(":app")
+include(":interop-fixture")
+project(":interop-fixture").projectDir = file("qa/interop-fixture")
