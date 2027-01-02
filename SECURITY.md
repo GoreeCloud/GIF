@@ -1,6 +1,6 @@
 # Security policy
 
-This project is a development alpha, not a production-hardened service. Please report suspected security issues privately to the repository owner via GitHub's private vulnerability reporting where enabled; do not publish secrets, exploit payloads or sensitive device data in public issues.
+This project is a development alpha, not a production-hardened service. Report security problems to GoreeCloud Support, as described under [Report a problem](#report-a-problem). Do not publish secrets, exploit payloads or sensitive device data in public issues.
 
 ## Current guardrails
 - No account access, permissions to contacts or files, telemetry SDK, background service or embedded browser. GIF search queries are transmitted to Openverse only after an explicit Search action; no automatic launch query or per-keystroke remote requests. Local sticker filtering remains on-device.
@@ -24,3 +24,13 @@ This project is a development alpha, not a production-hardened service. Please r
 - No penetration test, supply-chain SBOM acceptance, signed release or MIPS release clearance.
 
 Do not install development APKs from untrusted sources.
+
+## Report a problem
+
+Security problems in GIF's go to **GoreeCloud Support**, like those of every GoreeCloud product. Please don't open a public issue.
+
+1. Open the [private form](https://github.com/GoreeCloud/support/security/advisories/new). Only GoreeCloud can read what you write there. You need a GitHub account.
+2. Write "GIF's", and the version or the commit.
+3. Say what happens and how to make it happen again. Leave out passwords, keys and personal data, yours and those of other people.
+
+Support has no server of its own yet. Until it has, this form on GitHub takes its place.
